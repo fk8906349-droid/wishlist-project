@@ -1,0 +1,70 @@
+body {
+  margin: 0;
+  background-color: #000;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  text-align: center;
+  padding: 30px;
+}
+
+.title {
+  color: white;
+  font-size: 48px;
+  margin-bottom: 25px;
+}
+
+.search {
+  width: 320px;
+  padding: 12px;
+  border-radius: 25px;
+  border: none;
+  font-size: 16px;
+  margin-bottom: 40px;
+}
+
+.movies-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.card {
+  width: 220px;
+  background: #111;
+  color: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(255, 255, 255, 0.1);
+}
+
+.card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.card h2 {
+  font-size: 20px;
+  margin: 15px 10px 5px;
+}
+
+.card p {
+  color: #ccc;
+}
+
+.card button {
+  margin: 15px;
+  padding: 10px 20px;
+  border: none;
+  background: #ffffff;
+  color: black;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.card button:hover {
+  transform: scale(1.05);
+}
